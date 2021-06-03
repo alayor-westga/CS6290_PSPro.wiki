@@ -2,7 +2,7 @@
 Provide access functionality to Supervisors, Investigators, and Administrators. 
 Add basic functionality to add and view Complaints.
 
-## User stories
+## User stories to be covered
 ### As a supervisor, I want to:
 1. Login into the System
 2. Enter the contact information for a complaining citizen
