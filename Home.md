@@ -3,6 +3,8 @@ Welcome to the CS6290_PSPro wiki!
 # Vision Statement
 Implement a desktop application that enables law enforcement administrators a means to document and investigate citizen complaints against police officers.
 
+# Elevator Pitch
+
 # Actors
 * **Supervisor**: The person who will receive or intake complaints.
 * **Investigator**: The people that will investigate the complaints
