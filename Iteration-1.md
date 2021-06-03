@@ -1,4 +1,4 @@
-## Goal
+## Goal (Scope)
 Provide access functionality to Supervisors, Investigators, and Administrators. 
 Add basic functionality to add and view Complaints.
 
