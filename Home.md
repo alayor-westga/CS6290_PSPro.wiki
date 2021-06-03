@@ -5,6 +5,9 @@ The purpose of this new system is to track complaints from the public against po
 Implement a desktop application that enables law enforcement administrators a means to document and investigate citizen complaints against police officers.
 
 # Elevator Pitch
+The target audience for the elevator pitch are police administrators.
+
+In conjunction with a tenured police chief and other police leaders, we've developed a software product that will enhance the level of professionalism within your progressive police agency. The software will enable your staff to intake, document and investigate complaints against police officers. This is an important tool that will build greater community trust and accountability within your department. The software will also feature "early warning" reports to help you identify problems early.
 
 # Actors
 * **Supervisor**: The person who will receive or intake complaints.
