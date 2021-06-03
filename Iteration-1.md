@@ -19,5 +19,5 @@ Add basic functionality to add and view Complaints.
 2. View a list of all complaints 
 3. View a list of complaints by officer
 
-See the complete list of user stories [here](https://github.com/alayor-westga/CS6290_PSPro/wiki#user-stories)
+_See the complete list of user stories [here](https://github.com/alayor-westga/CS6290_PSPro/wiki#user-stories)_
 
