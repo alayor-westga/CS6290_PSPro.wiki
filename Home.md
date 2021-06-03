@@ -1,4 +1,5 @@
-Welcome to the CS6290_PSPro wiki!
+# Project Overview
+The purpose of this new system is to track complaints from the public against police officers as well as have the ability to create new records of complaints, update these records, assign them to different investigators, close them out, and other similar features.
 
 # Vision Statement
 Implement a desktop application that enables law enforcement administrators a means to document and investigate citizen complaints against police officers.
