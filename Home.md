@@ -53,3 +53,7 @@ In conjunction with a tenured police chief and other police leaders, we've devel
 5. Assign discipline and record it in the system (letter of reprimand, suspension, demotion, termination
 6. Generate a report that provides an overview of all complaints and provides some useful aggregated data (TBD)
 
+# User stories Outside Scope
+### As an Administrator, I want to:
+* Register officers and supervisors into the system.
+
