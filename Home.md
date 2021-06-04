@@ -50,7 +50,7 @@ In conjunction with a tenured police chief and other police leaders, we've devel
 2. View a list of all complaints ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 3. View a list of complaints by 'officer' ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 4. View complaints of officers who have received more than three complaints within the past twelve months
-5. Assign discipline and record it in the system (letter of reprimand, suspension, demotion, termination
+5. Assign discipline and record it in the system (none, letter of reprimand, suspension, demotion, termination
 6. Generate a report that provides an overview of all complaints and provides some useful aggregated data (TBD)
 
 # User stories Out Of Scope
