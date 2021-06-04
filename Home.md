@@ -26,7 +26,7 @@ In conjunction with a tenured police chief and other police leaders, we've devel
 * **Investigator**: The people that will investigate the complaints
 * **Administrator**: The person responsible for deciding how to respond to the complaint – the person who will determine discipline
 
-# User stories
+# User Stories
 ### As a Supervisor, I want to:
 1. Login into the System ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 2. Enter the contact information for a complaining citizen ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
@@ -54,7 +54,7 @@ In conjunction with a tenured police chief and other police leaders, we've devel
 5. Assign discipline and record it in the system (none, letter of reprimand, suspension, demotion, termination
 6. Generate a report that provides an overview of all complaints and provides some useful aggregated data (TBD)
 
-# User stories Out Of Scope
+# Out Of Scope User Stories 
 ### As an Administrator, I want to:
 * Manage officers and supervisors in the system (Create, Update, Delete, List).
 
