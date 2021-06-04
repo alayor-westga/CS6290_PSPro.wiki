@@ -32,7 +32,8 @@ In conjunction with a tenured police chief and other police leaders, we've devel
 2. Enter the contact information for a complaining citizen ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 3. Select the officer who is the subject of the complaint ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 4. Enter the initial details of the complaint from the citizen ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
-5. Search the system for citizens who may have complained in the past about any officer
+5. Assign allegation type as: excessive force, courtesy, derelict of duty, dangerous driving, officer safety violation, ethics, conduct unbecoming, other policy violation
+6. Search the system for citizens who may have complained in the past about any officer
 
 
 ### As an Investigator, I want to:
