@@ -12,7 +12,7 @@ Add basic functionality to add and view Complaints.
 
 ### As an investigator, I want to:
 1. Login into the System _[#25](https://github.com/alayor-westga/CS6290_PSPro/issues/25)_
-2. View the details of complaints _[#31](https://github.com/alayor-westga/CS6290_PSPro/issues/31)_
+3. Search complaints by officer _[#31](https://github.com/alayor-westga/CS6290_PSPro/issues/31)_
 
 ### As an Administrator, I want to:
 1. Login into the System _[#25](https://github.com/alayor-westga/CS6290_PSPro/issues/25)_
