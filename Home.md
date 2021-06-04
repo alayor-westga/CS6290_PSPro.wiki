@@ -37,8 +37,8 @@ In conjunction with a tenured police chief and other police leaders, we've devel
 
 ### As an Investigator, I want to:
 1. Login into the System ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
-2. View the details of complaints ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
-3. Search for complaints by an officer
+2. View the details of complaints 
+3. Search for complaints by an officer ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 4. Search for complaints by complaining party
 5. View all active complaints
 6. Add date-time stamped information to complaints
