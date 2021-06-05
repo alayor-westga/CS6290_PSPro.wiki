@@ -34,7 +34,7 @@ In conjunction with a tenured police chief and other police leaders, we've devel
 * **Administrator**: The person responsible for deciding how to respond to the complaint – the person who will determine discipline
 * **System Administrator**: The person responsible to give maintenance and add features to the system.
 
-#User Requirements
+# User Requirements
 A supervisor who logs in will be presented with a form to file a complaint. Generally, the supervisor would do this when receiving a phone call or walk-in from a citizen who wishes to file a complaint. 
 
 The supervisor will enter the complaining citizen’s contact information, the officer who is the subject of the complaint (drop-down list), and a brief summary of the complaint. When the supervisor saves this record, it will record the date it was created (automatically) as well as associate the supervisor’s name with the new complaint record. A supervisor cannot assign a disposition.
