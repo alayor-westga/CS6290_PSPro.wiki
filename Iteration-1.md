@@ -1,6 +1,6 @@
 ## Goal (Scope)
 Provide access functionality to Supervisors, Investigators, and Administrators. 
-Add basic functionality to add and view Complaints.
+Add basic functionality to add and view Complaints. We will include DB access in this iteration.
 
 ## User stories to be covered
 ### As a Supervisor, I want to:
