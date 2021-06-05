@@ -83,3 +83,7 @@ After a case has been closed, an officer can view a list of all cases in which h
 1. Use credentials of DB user with only permissions to a predefined set of Stores Procedure to be included in the system's source code. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 2. (OUT OF SCOPE) Manage authorization tokens for the DB user when executing Stored Procedures.
 
+# Enhanced Entity Relationship Diagram
+
+![EERD](https://raw.githubusercontent.com/alayor-westga/CS6290_PSPro/main/docs/EERD.png)
+
