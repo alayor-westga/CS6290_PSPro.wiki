@@ -20,5 +20,8 @@ Add basic functionality to add and view Complaints. We will include DB access in
 2. View a list of all active complaints. _(Issue: [#32](https://github.com/alayor-westga/CS6290_PSPro/issues/32), Alonso)_
 3. View a list of active complaints by 'officer'. _(Issue: [#33](https://github.com/alayor-westga/CS6290_PSPro/issues/33), Alonso)_
 
+### As the System Administrator, I want to:
+1. Use credentials of DB user with only permissions to a predefined set of Stores Procedure to be included in the system's source code. _(Issue: [#39](https://github.com/alayor-westga/CS6290_PSPro/issues/39), Alonso)_
+
 _See the complete list of user stories [here](https://github.com/alayor-westga/CS6290_PSPro/wiki#user-stories)_
 
