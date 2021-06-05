@@ -87,6 +87,9 @@ After a case has been closed, an officer can view a list of all cases in which h
 
 ![EERD](https://raw.githubusercontent.com/alayor-westga/CS6290_PSPro/main/docs/EERD.png)
 
+# State Diagrams
+![State Diagrams](https://raw.githubusercontent.com/alayor-westga/CS6290_PSPro/main/docs/State_Diagrams.png)
+
 # UI Mockups
 * [System Access](https://github.com/alayor-westga/CS6290_PSPro/blob/main/docs/ui-mockups/1_System_Access.pdf)
 * [Officer Complaint List](https://github.com/alayor-westga/CS6290_PSPro/blob/main/docs/ui-mockups/2_Officer_Complaint_List.pdf)
