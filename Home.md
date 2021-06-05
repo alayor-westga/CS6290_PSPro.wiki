@@ -88,11 +88,13 @@ After a case has been closed, an officer can view a list of all cases in which h
 ![EERD](https://raw.githubusercontent.com/alayor-westga/CS6290_PSPro/main/docs/EERD.png)
 
 # UI Mockups
-[System Access](https://github.com/alayor-westga/CS6290_PSPro/blob/main/docs/ui-mockups/1_System_Access.pdf)
-[Officer Complaint List](https://github.com/alayor-westga/CS6290_PSPro/blob/main/docs/ui-mockups/2_Officer_Complaint_List.pdf)
-[Officer Complaint Details](https://github.com/alayor-westga/CS6290_PSPro/blob/main/docs/ui-mockups/3_Officer_Complaint_Details.pdf)
-[Supervisor File Complaint](https://github.com/alayor-westga/CS6290_PSPro/blob/main/docs/ui-mockups/4_Supervisor.pdf)
-[Investigator Complaint List](https://github.com/alayor-westga/CS6290_PSPro/blob/main/docs/ui-mockups/5_Investigator_Complaint_List.pdf)
-[Investigator Manage Complaint](https://github.com/alayor-westga/CS6290_PSPro/blob/main/docs/ui-mockups/6_Investigator_Manage_Complaint.pdf)
+* [System Access](https://github.com/alayor-westga/CS6290_PSPro/blob/main/docs/ui-mockups/1_System_Access.pdf)
+* [Officer Complaint List](https://github.com/alayor-westga/CS6290_PSPro/blob/main/docs/ui-mockups/2_Officer_Complaint_List.pdf)
+* [Officer Complaint Details](https://github.com/alayor-westga/CS6290_PSPro/blob/main/docs/ui-mockups/3_Officer_Complaint_Details.pdf)
+* [Supervisor File Complaint](https://github.com/alayor-westga/CS6290_PSPro/blob/main/docs/ui-mockups/4_Supervisor.pdf)
+* [Investigator Complaint List](https://github.com/alayor-westga/CS6290_PSPro/blob/main/docs/ui-mockups/5_Investigator_Complaint_List.pdf)
+* [Investigator Manage Complaint](https://github.com/alayor-westga/CS6290_PSPro/blob/main/docs/ui-mockups/6_Investigator_Manage_Complaint.pdf)
+* [Administrator Complaint List](https://github.com/alayor-westga/CS6290_PSPro/blob/main/docs/ui-mockups/7_Administrator_Complaint_List.pdf)
+* [Administrator Manage Complaint](https://github.com/alayor-westga/CS6290_PSPro/blob/main/docs/ui-mockups/8_Administrator_Manage_Complaint.pdf)
 
 
