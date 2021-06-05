@@ -27,6 +27,7 @@ In conjunction with a tenured police chief and other police leaders, we've devel
 * **Supervisor**: The person who will receive or intake complaints.
 * **Investigator**: The people that will investigate the complaints and determine the disposition
 * **Administrator**: The person responsible for deciding how to respond to the complaint – the person who will determine discipline
+* **System Administrator**: The person responsible to give maintenance and add features to the system.
 
 #User Requirements
 A supervisor who logs in will be presented with a form to file a complaint. Generally, the supervisor would do this when receiving a phone call or walk-in from a citizen who wishes to file a complaint. 
@@ -69,6 +70,10 @@ After a case has been closed, an officer can view a list of all cases in which h
 5. Assign discipline and record it in the system (none, letter of reprimand, suspension, demotion, termination
 6. Generate a report that provides an overview of all complaints and provides some useful aggregated data (TBD)
 7. (OUT OF SCOPE) Manage officers and supervisors in the system (Create, Update, Delete, List)
+
+### As an Administrator, I want to:
+1. Use credentials of DB user with limited permissions to only a predefined set Stores Procedure to be used by the system.
+2. (OUT OF SCOPE) Manage authorization tokens for the DB user when executing Stored Procedures.
 
 ### As an Officer, I want to:
 1. View a list of <strong>closed</strong> complaints in which I am the accused officer
