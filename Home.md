@@ -53,7 +53,7 @@ After a case has been closed, an officer can view a list of all cases in which h
 1. Login into the System ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 2. View the details of complaints 
 3. Search for complaints by an officer ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
-4. Search for complaints by complaining party
+4. (OUT OF SCOPE) Search for complaints by complaining party
 5. View all active complaints
 6. Add date-time stamped information to complaints
 7. Add a Disposition to complaints as either sustained, not sustained, exonerated, or unfounded
@@ -68,12 +68,10 @@ After a case has been closed, an officer can view a list of all cases in which h
 4. View complaints of officers who have received more than three complaints within the past twelve months
 5. Assign discipline and record it in the system (none, letter of reprimand, suspension, demotion, termination
 6. Generate a report that provides an overview of all complaints and provides some useful aggregated data (TBD)
+7. (OUT OF SCOPE) Manage officers and supervisors in the system (Create, Update, Delete, List)
 
 ### As an Officer, I want to:
 1. View a list of <strong>closed</strong> complaints in which I am the accused officer
 2. View the details of any complaint in the list
 
-# Out Of Scope User Stories 
-### As an Administrator, I want to:
-* Manage officers and supervisors in the system (Create, Update, Delete, List).
 
