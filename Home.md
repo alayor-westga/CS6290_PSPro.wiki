@@ -23,6 +23,9 @@ The target audience for the elevator pitch is police administrators.
 
 In conjunction with a tenured police chief and other police leaders, we've developed a software product that will enhance the level of professionalism within your progressive police agency. The software will enable your staff to intake, document and investigate complaints against police officers. This is an important tool that will build greater community trust and accountability within your department. The software will also feature "early warning" reports helping you identify problems early.
 
+# Iteration Goals, Stories, and Issue Assignments
+[Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1)
+
 # Actors
 * **Citizen**: The member of the public making the complaint against the officer
 * **Officer**: The people named in the complaints
