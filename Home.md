@@ -71,12 +71,11 @@ After a case has been closed, an officer can view a list of all cases in which h
 6. Generate a report that provides an overview of all complaints and provides some useful aggregated data (TBD)
 7. (OUT OF SCOPE) Manage officers and supervisors in the system (Create, Update, Delete, List)
 
-### As the System Administrator, I want to:
-1. Use credentials of DB user with limited permissions to only a predefined set Stores Procedure to be used by the system.
-2. (OUT OF SCOPE) Manage authorization tokens for the DB user when executing Stored Procedures.
-
 ### As an Officer, I want to:
 1. View a list of <strong>closed</strong> complaints in which I am the accused officer
 2. View the details of any complaint in the list
 
+### As the System Administrator, I want to:
+1. Use credentials of DB user with limited permissions to only a predefined set Stores Procedure to be used by the system.
+2. (OUT OF SCOPE) Manage authorization tokens for the DB user when executing Stored Procedures.
 
