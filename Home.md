@@ -43,7 +43,7 @@ In conjunction with a tenured police chief and other police leaders, we've devel
 4. Search for complaints by complaining party
 5. View all active complaints
 6. Add date-time stamped information to complaints
-7. Label complaints as either sustained, not sustained, exonerated, or unfounded
+7. Add a Disposition to complaints as either sustained, not sustained, exonerated, or unfounded
 8. Close complaints once the investigation is completed 
 
 ### As an Administrator, I want to:
