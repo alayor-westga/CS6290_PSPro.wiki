@@ -1,8 +1,6 @@
 # Project Overview
 The purpose of this new software application is to track complaints from the public against police officers as well as have the ability to create new records of complaints, update these records, assign them to different investigators, close them out, and other related features.
 
-This software will be built using WinForms and C#.  It will be delivered as a desktop application, with Azure serving as the database.
-
 It is intended to be a full-featured internal affairs case management system. The deliverables include:
 
 * Secure login module; personnel are assigned roles, and each role will be able to access defined elements of the program's functionality
@@ -12,6 +10,10 @@ It is intended to be a full-featured internal affairs case management system. Th
 * Means for the investigator to close out the investigation
 * An administrator module where discipline can be assigned for every case that has been closed
 * A reports module that will produce a variety of reports designed to provide aggregated data, as well as data that will enable administrators to identify employees with an above-average complaint history
+
+# Project Architecture and Environment
+This software will be built using Window Forms and C#.  
+It will be delivered as a desktop application, with MS SQL Server as the database hosted in Azure.
 
 # Vision Statement
 Implement a desktop application that enables law enforcement administrators a means to document and investigate citizen complaints against police officers.
