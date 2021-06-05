@@ -76,6 +76,6 @@ After a case has been closed, an officer can view a list of all cases in which h
 2. View the details of any complaint in the list
 
 ### As the System Administrator, I want to:
-1. Use credentials of DB user with limited permissions to only a predefined set Stores Procedure to be used by the system.
+1. Use credentials of DB user with only permissions to a predefined set of Stores Procedure to be included in the system's source code.
 2. (OUT OF SCOPE) Manage authorization tokens for the DB user when executing Stored Procedures.
 
