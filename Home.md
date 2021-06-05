@@ -6,20 +6,20 @@ This software will be built using WinForms and C#.  It will be delivered as a de
 It is intended to be a full-featured internal affairs case management system. The deliverables include:
 
 * Secure login module; personnel are assigned roles, and each role will be able to access defined elements of the program's functionality
-* Module to receive and document complaints from the public - to include capture of the citizen's contact information, supervisor making the initial entry, and a summary of the complaint received
+* Module to receive and document complaints from the public - to include the capture of the citizen's contact information, supervisor making the initial entry, and a summary of the complaint received
 * Module for an internal affairs investigator to modify the initial complaint, including adding additional summary notes to the complaint record
-* Means for the investigator to record the "findings" of the investigation (generally this will either be not sustained, sustained, exonerated or unfounded)
-* Means for the the investigator to close out the investigation
+* Means for the investigator to record the "findings" of the investigation (generally this will either be not sustained, sustained, exonerated, or unfounded)
+* Means for the investigator to close out the investigation
 * An administrator module where discipline can be assigned for every case that has been closed
-* A reports module that will produce a variety of reports designed to provide aggregated data, as well as data that will enable administrators to identify employees with an above average complaint history
+* A reports module that will produce a variety of reports designed to provide aggregated data, as well as data that will enable administrators to identify employees with an above-average complaint history
 
 # Vision Statement
 Implement a desktop application that enables law enforcement administrators a means to document and investigate citizen complaints against police officers.
 
 # Elevator Pitch
-The target audience for the elevator pitch are police administrators.
+The target audience for the elevator pitch is police administrators.
 
-In conjunction with a tenured police chief and other police leaders, we've developed a software product that will enhance the level of professionalism within your progressive police agency. The software will enable your staff to intake, document and investigate complaints against police officers. This is an important tool that will build greater community trust and accountability within your department. The software will also feature "early warning" reports to help you identify problems early.
+In conjunction with a tenured police chief and other police leaders, we've developed a software product that will enhance the level of professionalism within your progressive police agency. The software will enable your staff to intake, document and investigate complaints against police officers. This is an important tool that will build greater community trust and accountability within your department. The software will also feature "early warning" reports helping you identify problems early.
 
 # Actors
 * **Citizen**: The member of the public making the complaint against the officer
@@ -32,9 +32,9 @@ In conjunction with a tenured police chief and other police leaders, we've devel
 #User Requirements
 A supervisor who logs in will be presented with a form to file a complaint. Generally, the supervisor would do this when receiving a phone call or walk-in from a citizen who wishes to file a complaint. 
 
-The supervisor will enter the complaining citizen’s contact information, the officer who is the subject of the complaint (drop down list), and a brief summary of the complaint. When the supervisor saves this record, it will record the date it was created (automatically) as well as associate the supervisor’s name with the new complaint record. A supervisor cannot assign a disposition.
+The supervisor will enter the complaining citizen’s contact information, the officer who is the subject of the complaint (drop-down list), and a brief summary of the complaint. When the supervisor saves this record, it will record the date it was created (automatically) as well as associate the supervisor’s name with the new complaint record. A supervisor cannot assign a disposition.
 
-An investigator will be able to show a list of all complaints OR complaints by officer OR by date. From a list of complaints, the investigator can select any one and bring up the details of the complaint. The investigator will then be able to add date/time stamped notes to the summary section. The investigator will be able to come back to this form and amend the summary section as many times as desired to add new notes. However, once the investigator assigns a disposition to the complaint, then the complaint is locked and the investigator can no longer edit the complaint. The investigator can also generate a new complaint just like a supervisor.
+An investigator will be able to show a list of all complaints OR complaints by officer OR by date. From a list of complaints, the investigator can select anyone and bring up the details of the complaint. The investigator will then be able to add date/time-stamped notes to the summary section. The investigator will be able to come back to this form and amend the summary section as many times as desired to add new notes. However, once the investigator assigns a disposition to the complaint, then the complaint is locked and the investigator can no longer edit the complaint. The investigator can also generate a new complaint just like a supervisor.
 
 An administrator can view a complaint any time after it is generated, but cannot assign a discipline until the investigator has assigned a disposition. An administrator is the only one who can assign discipline (none, letter of reprimand, suspension, demotion, termination). Once discipline is assigned the case is now considered closed, and cannot be further edited by anyone.  The administrator will also be able to generate the reports, as described in the user stories.
 
@@ -42,38 +42,39 @@ After a case has been closed, an officer can view a list of all cases in which h
 
 # User Stories
 ### As a Supervisor, I want to:
-1. Login into the System ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
-2. Enter the contact information for a complaining citizen ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
-3. Select the officer who is the subject of the complaint ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
-4. Enter the initial details of the complaint from the citizen ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
-5. Assign allegation type as: excessive force, courtesy, derelict of duty, dangerous driving, officer safety violation, ethics, conduct unbecoming, other policy violation
-6. Search the system for citizens who may have complained in the past about any officer
+1. Login into the System. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
+2. Enter the contact information for a complaining citizen. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
+3. Select the officer who is the subject of the complaint. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
+4. Enter the initial details of the complaint from the citizen. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
+5. Assign allegation type as excessive force, courtesy, derelict of duty, dangerous driving, officer safety violation, ethics, conduct unbecoming, other policy violation.
+6. Search the system for citizens who may have complained in the past about any officer.
 
 
 ### As an Investigator, I want to:
-1. Login into the System ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
-2. View the details of complaints 
-3. Search for complaints by an officer ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
-4. (OUT OF SCOPE) Search for complaints by complaining party
-5. View all active complaints
-6. Add date-time stamped information to complaints
-7. Add a Disposition to complaints as either sustained, not sustained, exonerated, or unfounded
-8. Close complaints once the investigation is completed
-9. (OUT OF SCOPE) Create new complaints just like a supervisor 
+1. Login into the System. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
+3. View a list of all complaints. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
+4. View a list of complaints by 'officer'. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
+5. Select and view the details of any complaint from the list.
+6. View all active complaints.
+7. Add date-time stamped information to complaints.
+8. Add a Disposition to complaints as either sustained, not sustained, exonerated, or unfounded.
+9. Close complaints once the investigation is completed.
+10. (OUT OF SCOPE) Search for complaints by complaining party.
+11. (OUT OF SCOPE) Create new complaints just like a supervisor.
 
 ### As an Administrator, I want to:
-1. Login into the System ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
-2. View a list of all complaints ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
-3. View a list of complaints by 'officer' ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
-4. Select and view the details of any complaint once it is created
-4. (OUT OF SCOPE) View complaints of officers who have received more than three complaints within the past twelve months
-5. Assign discipline and record it in the system (none, letter of reprimand, suspension, demotion, termination
-6. Generate a report that provides an overview of all complaints and provides some useful aggregated data (TBD)
-7. (OUT OF SCOPE) Manage officers and supervisors in the system (Create, Update, Delete, List)
+1. Login into the System. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
+2. View a list of all complaints. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
+3. View a list of complaints by 'officer'. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
+4. Select and view the details of any complaint from the list.
+5. Assign discipline and record it in the system (none, letter of reprimand, suspension, demotion, termination.
+6. Generate a report that provides an overview of all complaints and provides some useful aggregated data (TBD).
+7. (OUT OF SCOPE) View complaints of officers who have received more than three complaints within the past twelve months.
+8. (OUT OF SCOPE) Manage officers and supervisors in the system (Create, Update, Delete, List).
 
 ### As an Officer, I want to:
-1. View a list of <strong>closed</strong> complaints in which I am the accused officer
-2. View the details of any complaint in the list
+1. View a list of <strong>closed</strong> complaints in which I am the accused officer.
+2. View the details of any complaint in the list.
 
 ### As the System Administrator, I want to:
 1. Use credentials of DB user with only permissions to a predefined set of Stores Procedure to be included in the system's source code.
