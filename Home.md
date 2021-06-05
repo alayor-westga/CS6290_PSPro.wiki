@@ -53,7 +53,7 @@ After a case has been closed, an officer can view a list of all cases in which h
 ### As an Investigator, I want to:
 1. Login into the System. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 3. View a list of all active complaints. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
-4. View a list of complaints by 'officer'. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
+4. View a list of active complaints by 'officer'. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 5. Select and view the details of any complaint from the list.
 6. Add date-time stamped information to complaints.
 7. Add a Disposition to complaints as either sustained, not sustained, exonerated, or unfounded.
@@ -62,8 +62,8 @@ After a case has been closed, an officer can view a list of all cases in which h
 
 ### As an Administrator, I want to:
 1. Login into the System. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
-2. View a list of all complaints. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
-3. View a list of complaints by 'officer'. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
+2. View a list of all active complaints. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
+3. View a list of active complaints by 'officer'. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 4. Select and view the details of any complaint from the list.
 5. Close the Complaint by Assigning a discipline and record it in the system (none, letter of reprimand, suspension, demotion, termination.
 6. Generate a report that provides an overview of all complaints and provides some useful aggregated data (TBD).
