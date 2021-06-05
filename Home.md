@@ -70,7 +70,7 @@ After a case has been closed, an officer can view a list of all cases in which h
 6. Generate a report that provides an overview of all complaints and provides some useful aggregated data (TBD)
 
 ### As an Officer, I want to:
-1. View a list of complaints in which I am the accused officer, once the complaint has been closed
+1. View a list of <strong>closed<strong> complaints in which I am the accused officer
 2. View the details of any complaint in the list
 
 # Out Of Scope User Stories 
