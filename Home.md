@@ -57,15 +57,21 @@ After a case has been closed, an officer can view a list of all cases in which h
 5. View all active complaints
 6. Add date-time stamped information to complaints
 7. Add a Disposition to complaints as either sustained, not sustained, exonerated, or unfounded
-8. Close complaints once the investigation is completed 
+8. Close complaints once the investigation is completed
+9. Create new complaints just like a supervisor 
 
 ### As an Administrator, I want to:
 1. Login into the System ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 2. View a list of all complaints ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 3. View a list of complaints by 'officer' ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
+4. Select and view the details of any complaint once it is created
 4. View complaints of officers who have received more than three complaints within the past twelve months
 5. Assign discipline and record it in the system (none, letter of reprimand, suspension, demotion, termination
 6. Generate a report that provides an overview of all complaints and provides some useful aggregated data (TBD)
+
+### As an Officer, I want to:
+1. View a list of complaints in which I am the accused officer, once the complaint has been closed
+2. View the details of any complaint in the list
 
 # Out Of Scope User Stories 
 ### As an Administrator, I want to:
