@@ -1,7 +1,7 @@
 # Project Overview
-The purpose of this new software application is to track complaints from the public against police officers as well as have the ability to create new records of complaints, update these records, assign them to different investigators, close them out, and other similar features.
+The purpose of this new software application is to track complaints from the public against police officers as well as have the ability to create new records of complaints, update these records, assign them to different investigators, close them out, and other related features.
 
-This software will be built using WinForms and C#.  It will be delivered as a desktop application.
+This software will be built using WinForms and C#.  It will be delivered as a desktop application, with Azure serving as the database.
 
 It is intended to be a full-featured internal affairs case management system. The deliverables include:
 
@@ -22,9 +22,22 @@ The target audience for the elevator pitch are police administrators.
 In conjunction with a tenured police chief and other police leaders, we've developed a software product that will enhance the level of professionalism within your progressive police agency. The software will enable your staff to intake, document and investigate complaints against police officers. This is an important tool that will build greater community trust and accountability within your department. The software will also feature "early warning" reports to help you identify problems early.
 
 # Actors
+* **Citizen**: The member of the public making the complaint against the officer
+* **Officer**: The people named in the complaints
 * **Supervisor**: The person who will receive or intake complaints.
-* **Investigator**: The people that will investigate the complaints
+* **Investigator**: The people that will investigate the complaints and determine the disposition
 * **Administrator**: The person responsible for deciding how to respond to the complaint – the person who will determine discipline
+
+#User Requirements
+A supervisor who logs in will be presented with a form to file a complaint. Generally, the supervisor would do this when receiving a phone call or walk-in from a citizen who wishes to file a complaint. 
+
+The supervisor will enter the complaining citizen’s contact information, the officer who is the subject of the complaint (drop down list), and a brief summary of the complaint. When the supervisor saves this record, it will record the date it was created (automatically) as well as associate the supervisor’s name with the new complaint record. A supervisor cannot assign a disposition.
+
+An investigator will be able to show a list of all complaints OR complaints by officer OR by date. From a list of complaints, the investigator can select any one and bring up the details of the complaint. The investigator will then be able to add date/time stamped notes to the summary section. The investigator will be able to come back to this form and amend the summary section as many times as desired to add new notes. However, once the investigator assigns a disposition to the complaint, then the complaint is locked and the investigator can no longer edit the complaint. The investigator can also generate a new complaint just like a supervisor.
+
+An administrator can view a complaint any time after it is generated, but cannot assign a discipline until the investigator has assigned a disposition. An administrator is the only one who can assign discipline (none, letter of reprimand, suspension, demotion, termination). Once discipline is assigned the case is now considered closed, and cannot be further edited by anyone.  The administrator will also be able to generate the reports, as described in the user stories.
+
+After a case has been closed, an officer can view a list of all cases in which he or she was the subject of an investigation – except the officer will only be able to view the name of the citizen, but not any of his or her contact information.
 
 # User Stories
 ### As a Supervisor, I want to:
