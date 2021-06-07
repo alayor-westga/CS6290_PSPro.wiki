@@ -76,8 +76,8 @@ After a case has been closed, an officer can view a list of all cases in which h
 8. (OUT OF SCOPE) Manage officers and supervisors in the system (Create, Update, Delete, List).
 
 ### As an Officer, I want to:
-1. View a list of <strong>closed</strong> complaints in which I am the accused officer.
-2. View the details of any complaint in the list.
+1. (OUT OF SCOPE) View a list of <strong>closed</strong> complaints in which I am the accused officer.
+2. (OUT OF SCOPE) View the details of any complaint in the list.
 
 ### As the System Administrator, I want to:
 1. Use credentials of DB user with only permissions to a predefined set of Stores Procedure to be included in the system's source code. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
