@@ -16,7 +16,7 @@ This software will be built using Window Forms and C#.
 It will be delivered as a desktop application, with MS SQL Server as the database hosted in Azure.
 
 # Vision Statement
-Implement a desktop application that enables law enforcement administrators a means to document and investigate citizen complaints against police officers.
+Implement a desktop application named PSPro (Public Safety Professional) that enables law enforcement administrators a means to document and investigate citizen complaints against police officers.
 
 # Elevator Pitch
 The target audience for the elevator pitch is police administrators.
