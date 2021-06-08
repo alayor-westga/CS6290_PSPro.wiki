@@ -19,13 +19,13 @@ https://github.com/alayor-westga/CS6290_PSPro/milestone/2
 
 ### As an investigator, I want to:
 1. Login into the System. _[Issue #25](https://github.com/alayor-westga/CS6290_PSPro/issues/25)_
-2. View a list of all active complaints.
-3. View a list of active complaints by 'officer'.
+2. View a list of all active complaints. _[Issue #31](https://github.com/alayor-westga/CS6290_PSPro/issues/31)_
+3. View a list of active complaints by 'officer'. _[Issue #38](https://github.com/alayor-westga/CS6290_PSPro/issues/38)_
 
 ### As an Administrator, I want to:
 1. Login into the System. _[Issue #25](https://github.com/alayor-westga/CS6290_PSPro/issues/25)_
-2. View a list of all active complaints. _[Issue #31](https://github.com/alayor-westga/CS6290_PSPro/issues/31)_
-3. View a list of active complaints by 'officer'. _[Issue #38](https://github.com/alayor-westga/CS6290_PSPro/issues/38)_
+2. View a list of all active complaints. _[Issue #32](https://github.com/alayor-westga/CS6290_PSPro/issues/32)_
+3. View a list of active complaints by 'officer'. _[Issue #33](https://github.com/alayor-westga/CS6290_PSPro/issues/33)_
 
 ### As the System Administrator, I want to:
 1. Use credentials of DB user with only permissions to a predefined set of Stores Procedure to be included in the system's source code. _[Issue #39](https://github.com/alayor-westga/CS6290_PSPro/issues/39)_
