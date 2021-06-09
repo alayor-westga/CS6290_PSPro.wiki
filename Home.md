@@ -19,6 +19,9 @@ It will be delivered as a desktop application, with MS SQL Server as the databas
 Implement a desktop application named PSPro (Public Safety Professional) that enables law enforcement administrators a means to document and investigate citizen complaints against police officers.
 
 # Elevator Pitch
+
+[Elevator Pitch Flyer](https://github.com/alayor-westga/CS6290_PSPro/blob/main/docs/PSPro_Elevator_Pitch.pdf)
+
 The target audience for the elevator pitch is police administrators.
 
 In conjunction with a tenured police chief and other police leaders, we've developed a software product that will enhance the level of professionalism within your progressive police agency. The software will enable your staff to intake, document and investigate complaints against police officers. This is an important tool that will build greater community trust and accountability within your department. The software will also feature "early warning" reports helping you identify problems early.
