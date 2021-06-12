@@ -59,6 +59,7 @@ After a case has been closed, an officer can view a list of all cases in which h
 4. Enter the initial details of the complaint from the citizen. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 5. Assign allegation type as excessive force, courtesy, derelict of duty, dangerous driving, officer safety violation, ethics, conduct unbecoming, other policy violation.
 6. Search the system for citizens who may have complained in the past about any officer.
+7. Edit the information for an existing citizen before saving a new complaint to the db.
 
 
 ### As an Investigator, I want to:
