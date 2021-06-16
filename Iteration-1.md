@@ -32,7 +32,7 @@ https://github.com/alayor-westga/CS6290_PSPro/milestone/2
 
 _See the complete list of user stories [here](https://github.com/alayor-westga/CS6290_PSPro/wiki#user-stories)_
 
-##Iteration #1 Summary
+## Iteration #1 Summary
 For iteration #1, the team has delivered a functional application. PSPro allows Supervisors, Investigators and Administrators to access different parts of the system, based on their login credentials.  
 
 Specifically, Supervisors who are logged on gain access to a screen to create a new citizen complaint. The supervisor will enter the contact information for the citizen complaining, indicate the officer who is accused, the type of the allegation and a brief description of the complaint. Alternatively, before generating a complaint, alternatively the investigator may elect to search for an existing citizen in the database who has made a past complaint. The supervisor may then choose to select the existing citizen and use this citizen for the new complaint (hence, there can be multiple complaints associated with the same citizen).
