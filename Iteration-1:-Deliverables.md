@@ -18,7 +18,7 @@ Add basic functionality to add and view Complaints. We will include DB access in
 3. Select the officer who is the subject of the complaint. _[Issue #29](https://github.com/alayor-westga/CS6290_PSPro/issues/29)_
 4. Enter the initial details of the complaint from the citizen. _[Issue #30](https://github.com/alayor-westga/CS6290_PSPro/issues/30)_
 5. Search for existing Citizens by first or last name, OR by phone number, OR by email _[Issue #51](https://github.com/alayor-westga/CS6290_PSPro/issues/51)_
-6. Edit existing citizen information associated with the complaint before saving complaint to the db _[Issue #46](https://github.com/alayor-westga/CS6290_PSPro/issues/46)_
+6. Edit existing citizen information associated with the complaint before saving complaint to the DB _[Issue #46](https://github.com/alayor-westga/CS6290_PSPro/issues/46)_
 7. Assign allegation type as excessive force, courtesy, derelict of duty, dangerous driving, officer safety violation, ethics, conduct unbecoming, other policy violation _[Issue #55](https://github.com/alayor-westga/CS6290_PSPro/issues/55)_
 
 ### As an investigator, I want to:
@@ -37,7 +37,7 @@ Add basic functionality to add and view Complaints. We will include DB access in
 _See the complete list of user stories [here](https://github.com/alayor-westga/CS6290_PSPro/wiki#user-stories)_
 
 ## Iteration #1 Summary
-For iteration #1, the team has delivered a functional application. PSPro allows Supervisors, Investigators and Administrators to access different parts of the system, based on their login credentials.  
+For iteration #1, the team has delivered a functional application. PSPro allows Supervisors, Investigators, and Administrators to access different parts of the system, based on their login credentials.  
 
 Specifically, Supervisors who are logged on gain access to a screen to create a new citizen complaint. The supervisor will enter the contact information for the citizen complaining, indicate the officer who is accused, the type of the allegation and a brief description of the complaint. Alternatively, before generating a complaint, the investigator may elect to search for an existing citizen in the database who has made a past complaint. The supervisor may then choose to select the existing citizen and use this citizen for the new complaint (hence, there can be multiple complaints associated with the same citizen).
 
@@ -74,12 +74,12 @@ Here's an example:
     - And the allegation field is labeled as required
     - And the complaint summary field is labeled as required
 
-Each of these sentences is a single method being executed. These methods can click buttons, enter information in fields, or run assertions.
+Each of these sentences is a single method being executed. These methods can click buttons and enter information in fields (using FlaUI) or run assertions (using NUnit).
 
 Our E2E tests cover the whole application (UI, Controllers, and Database). Meaning that we didn't implement any kind of [Test Mocking](https://en.wikipedia.org/wiki/Mock_object).
 We achieved this by creating a local DB instance with the same schema as the production DB where real information is being saved.
 
-The E2E Tests results can be found [here](https://cs6290.s3.us-west-1.amazonaws.com/E2ETestsReport.html#/document/Standalone).
+The E2E test results can be found [here](https://cs6290.s3.us-west-1.amazonaws.com/E2ETestsReport.html#/document/Standalone).
 
 
 ### [Scope and initial issues for Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2)
