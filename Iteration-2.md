@@ -1,3 +1,18 @@
 ## Goal (Scope)
 Allow investigators and administrators to manage a complaint by setting its disposition and discipline.
 Allow investigators and administrators to add extra comments to the complaint.
+
+## User stories to be covered
+### As a Supervisor, I want to:
+7. Assign allegation type as excessive force, courtesy, derelict of duty, dangerous driving, officer safety violation, ethics, conduct unbecoming, other policy violation.
+8. Search the system for citizens who may have complained in the past about any officer.
+9. Edit the information for an existing citizen before saving a new complaint to the db.
+
+### As an investigator, I want to:
+5. Select and view the details of any complaint from the list.
+6. Add date-time stamped information to complaints.
+7. Add a Disposition to complaints as either sustained, not sustained, exonerated, or unfounded.
+
+### As an Administrator, I want to:
+4. Select and view the details of any complaint from the list.
+5. Close the Complaint by Assigning a discipline and record it in the system (none, letter of reprimand, suspension, demotion, termination.
