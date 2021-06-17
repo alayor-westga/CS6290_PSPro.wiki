@@ -23,6 +23,6 @@ https://github.com/alayor-westga/CS6290_PSPro/milestone/3
 
 ### As an Administrator, I want to:
 4. Select and view the details of any complaint from the list. _[Issue #61](https://github.com/alayor-westga/CS6290_PSPro/issues/61)_
-5. Close the Complaint by Assigning a discipline and record it in the system (none, letter of reprimand, suspension, demotion, termination. 
+5. Close the Complaint by Assigning a discipline and record it in the system (none, letter of reprimand, suspension, demotion, termination. _[Issue #62](https://github.com/alayor-westga/CS6290_PSPro/issues/62)_
 
 _See the complete list of user stories [here](https://github.com/alayor-westga/CS6290_PSPro/wiki#user-stories)_
