@@ -60,18 +60,18 @@ After a case has been closed, an officer can view a list of all cases in which h
 4. Enter the initial details of the complaint from the citizen. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 5. Search for existing Citizens by first or last name, OR by phone number, OR by email ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 6. Edit existing citizen information before saving complaint to the db ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
-6. Assign allegation type as excessive force, courtesy, derelict of duty, dangerous driving, officer safety violation, ethics, conduct unbecoming, other policy violation.
-7. Search the system for citizens who may have complained in the past about any officer.
-8. Edit the information for an existing citizen before saving a new complaint to the db.
+7. Assign allegation type as excessive force, courtesy, derelict of duty, dangerous driving, officer safety violation, ethics, conduct unbecoming, other policy violation. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2))
+8. Search the system for citizens who may have complained in the past about any officer. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2))
+9. Edit the information for an existing citizen before saving a new complaint to the db. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2))
 
 
 ### As an Investigator, I want to:
 1. Login into the System. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 3. View a list of all active complaints. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 4. View a list of active complaints by 'officer'. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
-5. Select and view the details of any complaint from the list.
-6. Add date-time stamped information to complaints.
-7. Add a Disposition to complaints as either sustained, not sustained, exonerated, or unfounded.
+5. Select and view the details of any complaint from the list. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2))
+6. Add date-time stamped information to complaints. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2))
+7. Add a Disposition to complaints as either sustained, not sustained, exonerated, or unfounded. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2))
 8. (OUT OF SCOPE) Search for complaints by the complaining party.
 9. (OUT OF SCOPE) Create new complaints just like a supervisor.
 
@@ -79,8 +79,8 @@ After a case has been closed, an officer can view a list of all cases in which h
 1. Login into the System. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 2. View a list of all active complaints. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 3. View a list of active complaints by 'officer'. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
-4. Select and view the details of any complaint from the list.
-5. Close the Complaint by Assigning a discipline and record it in the system (none, letter of reprimand, suspension, demotion, termination.
+4. Select and view the details of any complaint from the list. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2))
+5. Close the Complaint by Assigning a discipline and record it in the system (none, letter of reprimand, suspension, demotion, termination. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2))
 6. Generate a report that provides an overview of all complaints and provides some useful aggregated data (TBD).
 7. (OUT OF SCOPE) View complaints of officers who have received more than three complaints within the past twelve months.
 8. (OUT OF SCOPE) Manage officers and supervisors in the system (Create, Update, Delete, List).
