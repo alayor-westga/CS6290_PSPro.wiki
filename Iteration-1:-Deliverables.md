@@ -54,4 +54,6 @@ Regarding specific user stories, they are described above in detail, and each on
 _List of completed Iteration 1 [issues](https://github.com/alayor-westga/CS6290_PSPro/issues?q=is%3Aissue+is%3Aclosed+milestone%3A%22Iteration+1%22)_
 
 
+## Iteration 2
+[Scope and initial issues](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2)
 
