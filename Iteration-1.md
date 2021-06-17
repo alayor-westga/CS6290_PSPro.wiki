@@ -10,6 +10,7 @@ Add basic functionality to add and view Complaints. We will include DB access in
 4. Enter the initial details of the complaint from the citizen. _[Issue #30](https://github.com/alayor-westga/CS6290_PSPro/issues/30)_
 5. Search for existing Citizens by first or last name, OR by phone number, OR by email _[Issue #51](https://github.com/alayor-westga/CS6290_PSPro/issues/51)_
 6. Edit existing citizen information associated with the complaint before saving complaint to the db _[Issue #46](https://github.com/alayor-westga/CS6290_PSPro/issues/46)_
+7. Assign allegation type as excessive force, courtesy, derelict of duty, dangerous driving, officer safety violation, ethics, conduct unbecoming, other policy violation _[Issue #55](https://github.com/alayor-westga/CS6290_PSPro/issues/55)_
 
 ### As an investigator, I want to:
 1. Login into the System. _[Issue #25](https://github.com/alayor-westga/CS6290_PSPro/issues/25)_
