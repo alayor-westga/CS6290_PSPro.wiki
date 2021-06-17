@@ -72,6 +72,11 @@ Here's an example:
     - And the allegation field is labeled as required
     - And the complaint summary field is labeled as required
 
+Each of these sentences is a single method being executed. These methods can click buttons, enter information in fields, or run assertions.
+
+Our E2E tests exercise the application UI, Controllers, and Database. Meaning that we didn't implement any kind of [Test Mocking](https://en.wikipedia.org/wiki/Mock_object).
+We achieved this by creating a local DB instance with the same schema as the production DB where real information is being saved. In this type of test, we didn't implement mocking.
+
 
 ### [Scope and initial issues for Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2)
 
