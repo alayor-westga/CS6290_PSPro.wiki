@@ -11,10 +11,6 @@ https://github.com/alayor-westga/CS6290_PSPro/milestone/3
 * Alonso: [Issues](https://github.com/alayor-westga/CS6290_PSPro/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+2%22+assignee%3Aalayor-westga)
 
 ## User stories to be covered
-### As a Supervisor, I want to:
-7. Assign allegation type as excessive force, courtesy, derelict of duty, dangerous driving, officer safety violation, ethics, conduct unbecoming, other policy violation. _[Issue #55](https://github.com/alayor-westga/CS6290_PSPro/issues/55)_
-8. Search the system for citizens who may have complained in the past about any officer. _[Issue #56](https://github.com/alayor-westga/CS6290_PSPro/issues/56)_
-9. Edit the information for an existing citizen before saving a new complaint to the DB. _[Issue #57](https://github.com/alayor-westga/CS6290_PSPro/issues/57)_
 
 ### As an investigator, I want to:
 5. Select and view the details of any complaint from the list. _[Issue #58](https://github.com/alayor-westga/CS6290_PSPro/issues/58)_
