@@ -60,7 +60,7 @@ For the Unit Tests, we made use of the framework MSTest integrated with the IDE 
 
 For the E2E Tests, we made use of the frameworks [FlaUI](https://github.com/FlaUI/FlaUI) and [SpecFlow](https://specflow.org/).
 
-FlaUI helped us automatize the interaction with the app by entering information in fields and clicking buttons automatically in order to run assertions on the behavior of the app using the UI components. _For example, tests that an error message is shown if the wrong credentials are entered in the Login Form._
+FlaUI helped us automatize the interaction with the app by entering information in fields and clicking buttons automatically in order to run assertions on the behavior of the app using the UI components. _E.g. if the wrong credentials are entered in the Login Form, verify that an error message is shown._
 
 
 ### [Scope and initial issues for Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2)
