@@ -43,7 +43,7 @@ Specifically, Supervisors who are logged on gain access to a screen to create a 
 
 Investigators and Administrators who are logged in are shown a screen with all active complaints (that were created by the investigators). Both investigators and administrators are also able to select individual officers to display only the complaints associated with that officer.
 
-For this iteration, this team also created the database, which is hosted by a server in Azure cloud. The db script itself, a stored procedures script and a data script have also been created in case the db needs to be recreated.
+For this iteration, this team also created the database, which is hosted by a server in Azure cloud. The DB script itself, a stored procedures script and a data script have also been created in case the DB needs to be recreated.
 
 The MVC design principle was employed in the creation of this software application.
 
@@ -56,6 +56,5 @@ _List of completed Iteration 1 [issues](https://github.com/alayor-westga/CS6290_
 ## Test Report
 
 
-## Iteration 2
-[Scope and initial issues](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2)
+### [Scope and initial issues for Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2)
 
