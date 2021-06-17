@@ -56,11 +56,21 @@ _List of completed Iteration 1 [issues](https://github.com/alayor-westga/CS6290_
 ## Test Report
 For this project, we added two types of tests: Unit Tests and End-to-End (E2E) Tests.
 
-For the Unit Tests, we made use of the framework MSTest integrated with the IDE Visual Studio. Our coverage focus for Unit Testing was the Controller classes of our application. Our intention was to implement most of the logic there and leave the DAL classes just logic to DB queries running.
+For the Unit Tests, we made use of the framework MSTest integrated with the IDE Visual Studio 2019. We focused our unit test coverage on the Controller classes of our application. Our intention is to implement most of the logic in those classes. We decided not to add unit tests to our Data-access Layer (DAL) and View classes directly as these ones will be covered by the E2E Tests.
 
 For the E2E Tests, we made use of the frameworks [FlaUI](https://github.com/FlaUI/FlaUI) and [SpecFlow](https://specflow.org/).
 
 FlaUI helped us automatize the interaction with the app by entering information in fields and clicking buttons automatically in order to run assertions on the behavior of the app using the UI components. _E.g. if the wrong credentials are entered in the Login Form, verify that an error message is shown._
+
+SpecFlow helped us implement Behavior-driven Development (BDD) by adding executable sentences that are intended to be read by non-programmers. 
+
+Here's an example:
+- Scenario: Add new complaint with empty information 
+    - When click on save
+    - Then the first name field is labeled as required
+    - And the officer field is labeled as required
+    - And the allegation field is labeled as required
+    - And the complaint summary field is labeled as required
 
 
 ### [Scope and initial issues for Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2)
