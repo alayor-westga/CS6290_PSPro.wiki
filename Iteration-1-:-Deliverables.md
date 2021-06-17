@@ -2,7 +2,16 @@
 Provide access functionality to Supervisors, Investigators, and Administrators. 
 Add basic functionality to add and view Complaints. We will include DB access in this iteration.
 
-## User stories completed
+## App Download Links
+* [EXE File](https://github.com/alayor-westga/CS6290_PSPro/blob/main/installation/PSPro.exe?raw=true) (v1)
+* [Installer](https://github.com/alayor-westga/CS6290_PSPro/blob/main/installation/setup.exe?raw=true) (v1)
+
+## Credentials
+* Supervisor (username: **s-001**, password: **1234**)
+* Investigator (username: **i-001**, password: **1234**)
+* Administator (username: **a-001**, password: **1234**)
+
+## Completed User Stories
 ### As a Supervisor, I want to:
 1. Login into the System. _[Issue #25](https://github.com/alayor-westga/CS6290_PSPro/issues/25)_
 2. Enter the contact information for a complaining citizen.  _[Issue #27](https://github.com/alayor-westga/CS6290_PSPro/issues/27)_
