@@ -41,7 +41,7 @@ And finally, a full spectrum of tests have been implemented, and the details of 
 
 Regarding specific user stories, they are described above in detail, and each one has been implemented.
 
-List of completed Iteration 1 [issues](https://github.com/alayor-westga/CS6290_PSPro/issues?q=is%3Aissue+is%3Aclosed)
+List of completed Iteration 1 [issues](https://github.com/alayor-westga/CS6290_PSPro/issues?q=is%3Aissue+is%3Aclosed+milestone%3A%22Iteration+1%22)
 
 
 
