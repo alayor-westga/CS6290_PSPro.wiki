@@ -47,11 +47,13 @@ For this iteration, this team also created the database, which is hosted by a se
 
 The MVC design principle was employed in the creation of this software application.
 
-And finally, a full spectrum of tests have been implemented, and the details of both unit test and e2e tests are described in the test report.
+And finally, a full spectrum of tests have been implemented, and the details of both unit test and e2e tests are described in the test report below.
 
 Regarding specific user stories, they are described above in detail, and each one has been implemented.
 
 _List of completed Iteration 1 [issues](https://github.com/alayor-westga/CS6290_PSPro/issues?q=is%3Aissue+is%3Aclosed+milestone%3A%22Iteration+1%22)_
+
+## Test Report
 
 
 ## Iteration 2
