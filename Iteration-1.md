@@ -9,7 +9,7 @@ https://github.com/alayor-westga/CS6290_PSPro/milestone/2
 * Mike: [Issues](https://github.com/alayor-westga/CS6290_PSPro/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+1%22+assignee%3Amhamel1)
 * Alonso: [Issues](https://github.com/alayor-westga/CS6290_PSPro/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+1%22+assignee%3Aalayor-westga)
 
-## User stories to be covered
+## User stories completed
 ### As a Supervisor, I want to:
 1. Login into the System. _[Issue #25](https://github.com/alayor-westga/CS6290_PSPro/issues/25)_
 2. Enter the contact information for a complaining citizen.  _[Issue #27](https://github.com/alayor-westga/CS6290_PSPro/issues/27)_
