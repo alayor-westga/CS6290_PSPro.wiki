@@ -1,6 +1,7 @@
 # Executables
-* [EXE File](https://github.com/alayor-westga/CS6290_PSPro/blob/main/installation/PSPro.exe?raw=true)
-*  [Installer](https://github.com/alayor-westga/CS6290_PSPro/blob/main/installation/setup.exe?raw=true)
+## Iteration 1
+* [EXE File](https://github.com/alayor-westga/CS6290_PSPro/blob/main/installation/PSPro.exe?raw=true) (v1)
+* [Installer](https://github.com/alayor-westga/CS6290_PSPro/blob/main/installation/setup.exe?raw=true) (v1)
 
 # Credentials
 ### As Supervisor
