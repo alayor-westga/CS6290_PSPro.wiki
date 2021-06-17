@@ -1,7 +1,7 @@
 ## Goal (Scope)
 * Allow Supervisors to assign an allegation type to a complaint. Search for existing citizens and edit their information. (Only E2E Tests Pending)
 * Allow investigators to manage a complaint by setting its disposition and allow them to add any new comments.
-* Allow administrators to close a complaint by indicating a discipline as well as allowing them to add any new comments.
+* Allow administrators to close a complaint by indicating a discipline.
 
 ### Current Progress
 https://github.com/alayor-westga/CS6290_PSPro/milestone/3
