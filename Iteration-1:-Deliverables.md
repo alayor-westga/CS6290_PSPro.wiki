@@ -54,6 +54,9 @@ Regarding specific user stories, they are described above in detail, and each on
 _List of completed Iteration 1 [issues](https://github.com/alayor-westga/CS6290_PSPro/issues?q=is%3Aissue+is%3Aclosed+milestone%3A%22Iteration+1%22)_
 
 ## Test Report
+For this project, we added two types of tests: Unit Tests and End-to-End (E2E) Tests.
+For the Unit Tests, we made use of the framework MSTest integrated with the IDE Visual Studio. Our coverage focus for Unit Testing was the Controller classes of our application. Our intention was to implement most of the logic there and leave the DAL classes just logic to DB queries running.
+For the E2E Tests, we made use of the frameworks [FlaUI](https://github.com/FlaUI/FlaUI) and [SpecFlow](https://specflow.org/).
 
 
 ### [Scope and initial issues for Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2)
