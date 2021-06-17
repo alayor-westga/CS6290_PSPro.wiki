@@ -60,7 +60,7 @@ After a case has been closed, an officer can view a list of all cases in which h
 4. Enter the initial details of the complaint from the citizen. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 5. Search for existing Citizens who have complained in the past by first or last name, OR by phone number, OR by email ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 6. Edit existing Citizen information associated with a complaint before saving the complaint to the db ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
-7. Assign allegation type as excessive force, courtesy, derelict of duty, dangerous driving, officer safety violation, ethics, conduct unbecoming, other policy violation. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2))
+7. Assign allegation type as excessive force, courtesy, derelict of duty, dangerous driving, officer safety violation, ethics, conduct unbecoming, other policy violation. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
 
 ### As an Investigator, I want to:
 1. Login into the System. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1))
