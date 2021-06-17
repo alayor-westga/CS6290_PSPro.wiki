@@ -2,6 +2,13 @@
 Allow investigators and administrators to manage a complaint by setting its disposition and discipline.
 Allow investigators and administrators to add extra comments to the complaint.
 
+### Current Progress
+https://github.com/alayor-westga/CS6290_PSPro/milestone/3
+
+### Current Assigned Issues
+* Mike: [Issues](https://github.com/alayor-westga/CS6290_PSPro/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+2%22+assignee%3Amhamel1)
+* Alonso: [Issues](https://github.com/alayor-westga/CS6290_PSPro/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+2%22+assignee%3Aalayor-westga)
+
 ## User stories to be covered
 ### As a Supervisor, I want to:
 7. Assign allegation type as excessive force, courtesy, derelict of duty, dangerous driving, officer safety violation, ethics, conduct unbecoming, other policy violation.
@@ -16,3 +23,5 @@ Allow investigators and administrators to add extra comments to the complaint.
 ### As an Administrator, I want to:
 4. Select and view the details of any complaint from the list.
 5. Close the Complaint by Assigning a discipline and record it in the system (none, letter of reprimand, suspension, demotion, termination.
+
+_See the complete list of user stories [here](https://github.com/alayor-westga/CS6290_PSPro/wiki#user-stories)_
