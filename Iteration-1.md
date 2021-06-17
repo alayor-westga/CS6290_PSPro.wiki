@@ -2,13 +2,6 @@
 Provide access functionality to Supervisors, Investigators, and Administrators. 
 Add basic functionality to add and view Complaints. We will include DB access in this iteration.
 
-### Current Progress
-https://github.com/alayor-westga/CS6290_PSPro/milestone/2
-
-### Current Assigned Issues
-* Mike: [Issues](https://github.com/alayor-westga/CS6290_PSPro/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+1%22+assignee%3Amhamel1)
-* Alonso: [Issues](https://github.com/alayor-westga/CS6290_PSPro/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+1%22+assignee%3Aalayor-westga)
-
 ## User stories completed
 ### As a Supervisor, I want to:
 1. Login into the System. _[Issue #25](https://github.com/alayor-westga/CS6290_PSPro/issues/25)_
