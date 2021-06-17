@@ -28,6 +28,7 @@ In conjunction with a tenured police chief and other police leaders, we've devel
 
 ## Iteration Goals, Stories, and Issue Assignments
 [Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1)
+[Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2)
 
 ## Product Backlog
 https://github.com/alayor-westga/CS6290_PSPro/issues
