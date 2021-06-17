@@ -58,6 +58,8 @@ For this project, we added two types of tests: Unit Tests and End-to-End (E2E) T
 
 For the Unit Tests, we made use of the framework MSTest integrated with the IDE Visual Studio 2019. We focused our unit test coverage on the Controller classes of our application. Our intention is to implement most of the logic in those classes. We decided not to add unit tests to our Data-access Layer (DAL) and View classes directly as these ones will be covered by the E2E Tests.
 
+We made use of [Moq](https://github.com/Moq/moq4/wiki/Quickstart) to Mock the DAL classes that interact with the Controller classes.
+
 For the E2E Tests, we made use of the frameworks [FlaUI](https://github.com/FlaUI/FlaUI) and [SpecFlow](https://specflow.org/).
 
 FlaUI helped us automatize the interaction with the app by entering information in fields and clicking buttons automatically in order to run assertions on the behavior of the app using the UI components. _E.g. if the wrong credentials are entered in the Login Form, verify that an error message is shown._
@@ -74,8 +76,8 @@ Here's an example:
 
 Each of these sentences is a single method being executed. These methods can click buttons, enter information in fields, or run assertions.
 
-Our E2E tests exercise the application UI, Controllers, and Database. Meaning that we didn't implement any kind of [Test Mocking](https://en.wikipedia.org/wiki/Mock_object).
-We achieved this by creating a local DB instance with the same schema as the production DB where real information is being saved. In this type of test, we didn't implement mocking.
+Our E2E tests cover the whole application (UI, Controllers, and Database). Meaning that we didn't implement any kind of [Test Mocking](https://en.wikipedia.org/wiki/Mock_object).
+We achieved this by creating a local DB instance with the same schema as the production DB where real information is being saved.
 
 
 ### [Scope and initial issues for Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2)
