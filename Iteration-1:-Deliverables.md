@@ -56,9 +56,9 @@ _List of completed Iteration 1 [issues](https://github.com/alayor-westga/CS6290_
 ## Test Report
 For this project, we added two types of tests: Unit Tests and End-to-End (E2E) Tests.
 
-For the Unit Tests, we made use of the framework MSTest integrated with the IDE Visual Studio 2019. We focused our unit test coverage on the Controller classes of our application. Our intention is to implement most of the logic in those classes. We decided not to add unit tests to our Data-access Layer (DAL) and View classes directly as these ones will be covered by the E2E Tests.
+For the Unit Tests, we made use of the framework MSTest integrated with the IDE Visual Studio 2019. We focused our unit test coverage on the Controller classes of our application. Our intention is to implement most of the logic in those classes. We decided not to add unit tests to our Data-access Layer (DAL) and View classes directly as these ones will be covered by the E2E Tests. We made use of [Moq](https://github.com/Moq/moq4/wiki/Quickstart) to Mock the DAL classes that interact with the Controller classes.
 
-We made use of [Moq](https://github.com/Moq/moq4/wiki/Quickstart) to Mock the DAL classes that interact with the Controller classes.
+The Unit Tests results can be found [here](https://raw.githubusercontent.com/alayor-westga/CS6290_PSPro/main/docs/testReports/UnitTestsReport.png).
 
 For the E2E Tests, we made use of the frameworks [FlaUI](https://github.com/FlaUI/FlaUI) and [SpecFlow](https://specflow.org/).
 
@@ -78,6 +78,8 @@ Each of these sentences is a single method being executed. These methods can cli
 
 Our E2E tests cover the whole application (UI, Controllers, and Database). Meaning that we didn't implement any kind of [Test Mocking](https://en.wikipedia.org/wiki/Mock_object).
 We achieved this by creating a local DB instance with the same schema as the production DB where real information is being saved.
+
+The E2E Tests results can be found 
 
 
 ### [Scope and initial issues for Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2)
