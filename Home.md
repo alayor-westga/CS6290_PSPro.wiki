@@ -27,7 +27,7 @@ The target audience for the elevator pitch is police administrators.
 In conjunction with a tenured police chief and other police leaders, we've developed a software product that will enhance the level of professionalism within your progressive police agency. The software will enable your staff to intake, document and investigate complaints against police officers. This is an important tool that will build greater community trust and accountability within your department. The software will also feature "early warning" reports helping you identify problems early.
 
 ## Iteration Goals, Stories, Issue Assignments and Iteration Summaries
-* [Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1)
+* [Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1:-Deliverables)
 * [Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2)
 
 ## Product Backlog
