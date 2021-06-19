@@ -4,7 +4,7 @@ Add basic functionality to add and view Complaints. We will include DB access in
 
 ## App Download Links
 * [EXE File](https://github.com/alayor-westga/CS6290_PSPro/blob/main/installation/PSPro.exe?raw=true) (v1)
-* [Installer](https://github.com/alayor-westga/CS6290_PSPro/blob/main/installation/setup.exe?raw=true) (v1)
+* [Installer](https://github.com/alayor-westga/CS6290_PSPro/blob/main/installation/Setup.zip?raw=true) (v1)
 
 _Note: In case the exe file doesn't work, please try with the installer._
 
