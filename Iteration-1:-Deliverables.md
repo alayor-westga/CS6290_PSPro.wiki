@@ -8,7 +8,7 @@ Add basic functionality to add and view Complaints. We will include DB access in
 
 _Note: In case the exe file doesn't work, please try with the installer._
 
-In addition, if you receive the error message in your web browser's download bar: 'PSPro.exe is not commonly downloaded and may be dangerous', please click the arrow and menu option to 'keep'. Once the program launches, if Microsoft Defender prevents the app from running, click 'More info' and then select the option to 'Run Anyway.'
+In addition, if you receive the error message in your web browser's download bar: 'PSPro.exe is not commonly downloaded and may be dangerous' or 'this file could harm your computer and was blocked', please click the option to 'see more' or 'keep' in your browser. Once the program launches, if Microsoft Defender prevents the app from running, click 'More info' and then select the option to 'Run Anyway.'
 
 ## Credentials
 * Supervisor (username: **s-001**, password: **1234**)
