@@ -45,7 +45,7 @@ For iteration #1, the team has delivered a functional application. PSPro allows 
 
 Specifically, Supervisors who are logged on gain access to a screen to create a new citizen complaint. The supervisor will enter the contact information for the citizen complaining, indicate the officer who is accused, the type of the allegation and a brief description of the complaint. Alternatively, before generating a complaint, the investigator may elect to search for an existing citizen in the database who has made a past complaint. The supervisor may then choose to select the existing citizen and use this citizen for the new complaint (hence, there can be multiple complaints associated with the same citizen).
 
-Investigators and Administrators who are logged in are shown a screen with all active complaints (that were created by the investigators). Both investigators and administrators are also able to select individual officers to display only the complaints associated with that officer.
+Investigators and Administrators who are logged in are shown a screen with all active complaints (that were created by the Supervisors). Both investigators and administrators are also able to select individual officers to display only the complaints associated with that officer.
 
 For this iteration, this team also created the database, which is hosted by a server in Azure cloud. The DB script itself, a stored procedures script and a data script have also been created in case the DB needs to be recreated.
 
