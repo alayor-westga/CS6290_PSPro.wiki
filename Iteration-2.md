@@ -1,7 +1,7 @@
 ## Goal (Scope)
 * Allow investigators and administrators to select and view the details of any complaint from the list
 * Allow investigators to add date-time stamped information to the complaint and assign a disposition to the complaints
-* Allow administrators to assign discipline to the complaint
+* Allow administrators to add date-time stamped information to the complaint and to assign discipline to the complaint
 * Add unit and/or e2e tests to test all code that will implement the user stories in this iteration
 
 ### Current Progress
