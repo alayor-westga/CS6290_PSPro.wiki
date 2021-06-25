@@ -78,7 +78,7 @@ After a case has been closed, an officer can view a list of all cases in which h
 2. View a list of all active complaints. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1:-Deliverables))
 3. View a list of active complaints by 'officer'. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1:-Deliverables))
 4. Select and view the details of any complaint from the list. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2))
-5. Add date-time stamped information to the complaint.
+5. Add date-time stamped information to the complaint. _[Issue #71](https://github.com/alayor-westga/CS6290_PSPro/issues/71)_
 6. Close the Complaint by Assigning a discipline and record it in the system (none, letter of reprimand, suspension, demotion, termination. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2))
 7. Generate a report that provides an overview of all complaints and provides some useful aggregated data (TBD).
 8. (OUT OF SCOPE) View complaints of officers who have received more than three complaints within the past twelve months.
