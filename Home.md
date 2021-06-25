@@ -71,16 +71,19 @@ After a case has been closed, an officer can view a list of all cases in which h
 7. Add a Disposition to complaints as either sustained, not sustained, exonerated, or unfounded. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2))
 8. (OUT OF SCOPE) Search for complaints by the complaining party.
 9. (OUT OF SCOPE) Create new complaints just like a supervisor.
+10. (OUT OF SCOPE) View a list, and the details of any closed complaints.
 
 ### As an Administrator, I want to:
 1. Login into the System. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1:-Deliverables))
 2. View a list of all active complaints. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1:-Deliverables))
 3. View a list of active complaints by 'officer'. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1:-Deliverables))
 4. Select and view the details of any complaint from the list. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2))
-5. Close the Complaint by Assigning a discipline and record it in the system (none, letter of reprimand, suspension, demotion, termination. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2))
-6. Generate a report that provides an overview of all complaints and provides some useful aggregated data (TBD).
-7. (OUT OF SCOPE) View complaints of officers who have received more than three complaints within the past twelve months.
-8. (OUT OF SCOPE) Manage officers and supervisors in the system (Create, Update, Delete, List).
+5. Add date-time stamped information to the complaint.
+6. Close the Complaint by Assigning a discipline and record it in the system (none, letter of reprimand, suspension, demotion, termination. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2))
+7. Generate a report that provides an overview of all complaints and provides some useful aggregated data (TBD).
+8. (OUT OF SCOPE) View complaints of officers who have received more than three complaints within the past twelve months.
+9. (OUT OF SCOPE) Manage officers and supervisors in the system (Create, Update, Delete, List).
+10. (OUT OF SCOPE) View a list, and the details of any closed complaints.
 
 ### As an Officer, I want to:
 1. (OUT OF SCOPE) View a list of <strong>closed</strong> complaints in which I am the accused officer.
