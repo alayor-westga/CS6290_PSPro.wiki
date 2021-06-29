@@ -83,7 +83,7 @@ Each of these sentences is a single method being executed. These methods can cli
 Our E2E tests cover the whole application (UI, Controllers, and Database). Meaning that we didn't implement any kind of [Test Mocking](https://en.wikipedia.org/wiki/Mock_object).
 We achieved this by creating a local DB instance with the same schema as the production DB where real information is being saved.
 
-The E2E test results can be found [here](https://cs6290.s3.us-west-1.amazonaws.com/E2ETestsReport.html#/document/Standalone).
+The E2E test results can be found [here](https://cs6290.s3.us-west-1.amazonaws.com/E2ETestsReportI1.html#/document/Standalone).
 
 ![E2E Test Statistics](https://raw.githubusercontent.com/alayor-westga/CS6290_PSPro/main/docs/testReports/Iter1TestReport.png)
 
