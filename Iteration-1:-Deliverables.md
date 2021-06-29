@@ -85,6 +85,8 @@ We achieved this by creating a local DB instance with the same schema as the pro
 
 The E2E test results can be found [here](https://cs6290.s3.us-west-1.amazonaws.com/E2ETestsReport.html#/document/Standalone).
 
+![E2E Test Statistics](https://raw.githubusercontent.com/alayor-westga/CS6290_PSPro/main/docs/testReports/Iter1TestReport.png)
+
 
 ### [Scope and initial issues for Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2)
 
