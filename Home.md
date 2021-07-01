@@ -83,7 +83,7 @@ After a case has been closed, an officer can view a list of all cases in which h
 7. Generate a report that provides an overview of all complaints and provides some useful aggregated data (TBD). https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-3
 8. (OUT OF SCOPE) View complaints of officers who have received more than three complaints within the past twelve months.
 9. (OUT OF SCOPE) Manage officers and supervisors in the system (Create, Update, Delete, List).
-10. View a list, and the details of any closed complaints. https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-3
+10. View a list, and the details of any closed complaints. ([Iteration 3](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-3))
 
 ### As an Officer, I want to:
 1. (OUT OF SCOPE) View a list of <strong>closed</strong> complaints in which I am the accused officer.
