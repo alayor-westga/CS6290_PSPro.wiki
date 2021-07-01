@@ -35,6 +35,7 @@ We added unit tests to the complaint controller to make sure the investigator an
 
 The Unit Tests results can be found [here](https://raw.githubusercontent.com/alayor-westga/CS6290_PSPro/main/docs/testReports/i2/UnitTestReport.png).
 
+A total of 7 new E2E test scenarios were added. We added a couple of scenarios to the "Add New Complaint" feature to make sure we can add complaints from citizens that are already registered on the system. And also, to make sure that any modification to the citizen info is reflected in the database. 
 
 
 The E2E test results can be found [here](https://cs6290.s3.us-west-1.amazonaws.com/E2ETestsReportI2.html#/document/Standalone).
