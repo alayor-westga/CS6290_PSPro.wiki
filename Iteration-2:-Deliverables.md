@@ -4,15 +4,24 @@
 * Allow administrators to add date-time stamped information to the complaint and to assign discipline to the complaint
 * Add unit and/or e2e tests to test all code that will implement the user stories in this iteration
 
+## App Download Links
+* [EXE File](https://github.com/alayor-westga/CS6290_PSPro/blob/main/installation/i2/PSPro.exe?raw=true) (v2)
+* [Installer](https://github.com/alayor-westga/CS6290_PSPro/blob/main/installation/i2/Setup.zip?raw=true) (v2)
+
+_Note: In case the exe file doesn't work, please try with the installer._
+
+In addition, if you receive the error message in your web browser's download bar: 'PSPro.exe is not commonly downloaded and may be dangerous' or 'this file could harm your computer and was blocked', please click the option to 'see more' or 'keep' in your browser. Once the program launches, if Microsoft Defender prevents the app from running, click 'More info' and then select the option to 'Run Anyway.'
+
+## Credentials
+* Supervisor (username: **s-001**, password: **1234**)
+* Investigator (username: **i-001**, password: **1234**)
+* Administrator (username: **a-001**, password: **1234**)
+
 ### Current Progress
 https://github.com/alayor-westga/CS6290_PSPro/milestone/3
 
-### Current Assigned Issues
-* Mike: [Issues](https://github.com/alayor-westga/CS6290_PSPro/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+2%22+assignee%3Amhamel1)
-* Alonso: [Issues](https://github.com/alayor-westga/CS6290_PSPro/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+2%22+assignee%3Aalayor-westga)
 
-## User stories to be covered
-
+## Completed User Stories
 ### As an investigator, I want to:
 1. Select and view the details of any complaint from the list. _[Issue #58](https://github.com/alayor-westga/CS6290_PSPro/issues/58)_
 2. Add date-time stamped information to complaints. _[Issue #59](https://github.com/alayor-westga/CS6290_PSPro/issues/59)_
@@ -24,3 +33,5 @@ https://github.com/alayor-westga/CS6290_PSPro/milestone/3
 6. Close the Complaint by Assigning a discipline and record it in the system (none, letter of reprimand, suspension, demotion, termination. _[Issue #62](https://github.com/alayor-westga/CS6290_PSPro/issues/62)_
 
 _See the complete list of user stories [here](https://github.com/alayor-westga/CS6290_PSPro/wiki#user-stories)_
+
+### [Scope and initial issues for Iteration 3](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-3)
