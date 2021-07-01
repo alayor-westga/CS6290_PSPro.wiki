@@ -9,8 +9,8 @@ Finally, a new report will be included that will show a ranking of allegation ty
 
 ## User Stories To Be Covered
 ### As an investigator, I want to:
-9. View a list and the details of any closed complaints.
+9. View a list and the details of any closed complaints. _[Issue #76](https://github.com/alayor-westga/CS6290_PSPro/issues/76)_ , _[Issue #78](https://github.com/alayor-westga/CS6290_PSPro/issues/78)_
 
 ### As an Administrator, I want to:
 7. Generate a report that provides an overview of all complaints and provides some useful aggregated data (TBD).
-10. View a list and the details of any closed complaints.
+10. View a list and the details of any closed complaints. _[Issue #77](https://github.com/alayor-westga/CS6290_PSPro/issues/77)_ , _[Issue #79](https://github.com/alayor-westga/CS6290_PSPro/issues/79)_
