@@ -1,2 +1,7 @@
 ## Goal (Scope)
-* 
+In this iteration, we'll include a couple of user stories previously marked as out of scope.
+
+We'll add functionality for investigators and administrators to see closed complaints and view their details
+as well as E2E test scenarios that will cover these features.
+
+Finally, a new report will be included that will show a ranking of allegation types aggregated by year in the past 3 years.
