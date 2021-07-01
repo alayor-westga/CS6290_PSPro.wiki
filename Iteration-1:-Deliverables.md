@@ -88,5 +88,5 @@ The E2E test results can be found [here](https://cs6290.s3.us-west-1.amazonaws.c
 ![E2E Test Statistics](https://raw.githubusercontent.com/alayor-westga/CS6290_PSPro/main/docs/testReports/i1/TestReportAnalytics.png)
 
 
-### [Scope and initial issues for Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2)
+### [Scope and initial issues for Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2:-Deliverables)
 
