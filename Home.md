@@ -28,7 +28,7 @@ In conjunction with a tenured police chief and other police leaders, we've devel
 
 ## Iteration Goals, Stories, Issue Assignments and Iteration Summaries
 * [Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1:-Deliverables)
-* [Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2)
+* [Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2:-Deliverables)
 
 ## Product Backlog
 https://github.com/alayor-westga/CS6290_PSPro/issues
@@ -66,9 +66,9 @@ After a case has been closed, an officer can view a list of all cases in which h
 1. Login into the System. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1:-Deliverables))
 3. View a list of all active complaints. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1:-Deliverables))
 4. View a list of active complaints by 'officer'. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1:-Deliverables))
-5. Select and view the details of any complaint from the list. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2))
-6. Add date-time stamped information to complaints. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2))
-7. Add a Disposition to complaints as either sustained, not sustained, exonerated, or unfounded. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2))
+5. Select and view the details of any complaint from the list. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2:-Deliverables))
+6. Add date-time stamped information to complaints. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2:-Deliverables))
+7. Add a Disposition to complaints as either sustained, not sustained, exonerated, or unfounded. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2:-Deliverables))
 8. (OUT OF SCOPE) Search for complaints by the complaining party.
 9. (OUT OF SCOPE) Create new complaints just like a supervisor.
 10. (OUT OF SCOPE) View a list, and the details of any closed complaints.
@@ -77,9 +77,9 @@ After a case has been closed, an officer can view a list of all cases in which h
 1. Login into the System. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1:-Deliverables))
 2. View a list of all active complaints. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1:-Deliverables))
 3. View a list of active complaints by 'officer'. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1:-Deliverables))
-4. Select and view the details of any complaint from the list. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2))
-5. Add date-time stamped information to the complaint. _[Issue #71](https://github.com/alayor-westga/CS6290_PSPro/issues/71)_
-6. Close the Complaint by Assigning a discipline and record it in the system (none, letter of reprimand, suspension, demotion, termination. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2))
+4. Select and view the details of any complaint from the list. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2:-Deliverables))
+5. Add date-time stamped information to the complaint. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2:-Deliverables))
+6. Close the Complaint by Assigning a discipline and record it in the system (none, letter of reprimand, suspension, demotion, termination. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2:-Deliverables))
 7. Generate a report that provides an overview of all complaints and provides some useful aggregated data (TBD).
 8. (OUT OF SCOPE) View complaints of officers who have received more than three complaints within the past twelve months.
 9. (OUT OF SCOPE) Manage officers and supervisors in the system (Create, Update, Delete, List).
