@@ -62,7 +62,7 @@ For this project, we added two types of tests: Unit Tests and End-to-End (E2E) T
 
 For the Unit Tests, we made use of the framework MSTest integrated with the IDE Visual Studio 2019. We focused our unit test coverage on the Controller classes of our application. Our intention is to implement most of the logic in those classes. We made use of [Moq](https://github.com/Moq/moq4/wiki/Quickstart) to Mock the DAL classes that interact with the Controller classes.
 
-The Unit Tests results can be found [here](https://raw.githubusercontent.com/alayor-westga/CS6290_PSPro/main/docs/testReports/UnitTestsReport.png).
+The Unit Tests results can be found [here](https://raw.githubusercontent.com/alayor-westga/CS6290_PSPro/main/docs/testReports/i1/UnitTestsReport.png).
 
 For the E2E Tests, we made use of the frameworks [FlaUI](https://github.com/FlaUI/FlaUI) and [SpecFlow](https://specflow.org/).
 
@@ -85,7 +85,7 @@ We achieved this by creating a local DB instance with the same schema as the pro
 
 The E2E test results can be found [here](https://cs6290.s3.us-west-1.amazonaws.com/E2ETestsReportI1.html#/document/Standalone).
 
-![E2E Test Statistics](https://raw.githubusercontent.com/alayor-westga/CS6290_PSPro/main/docs/testReports/Iter1TestReport.png)
+![E2E Test Statistics](https://raw.githubusercontent.com/alayor-westga/CS6290_PSPro/main/docs/testReports/i1/TestReportAnalytics.png)
 
 
 ### [Scope and initial issues for Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2)
