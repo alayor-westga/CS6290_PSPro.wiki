@@ -17,10 +17,6 @@ In addition, if you receive the error message in your web browser's download bar
 * Investigator (username: **i-001**, password: **1234**)
 * Administrator (username: **a-001**, password: **1234**)
 
-### Current Progress
-https://github.com/alayor-westga/CS6290_PSPro/milestone/3
-
-
 ## Completed User Stories
 ### As an investigator, I want to:
 1. Select and view the details of any complaint from the list. _[Issue #58](https://github.com/alayor-westga/CS6290_PSPro/issues/58)_
