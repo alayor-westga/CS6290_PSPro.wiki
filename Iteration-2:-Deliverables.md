@@ -31,16 +31,18 @@ In addition, if you receive the error message in your web browser's download bar
 _See the complete list of user stories [here](https://github.com/alayor-westga/CS6290_PSPro/wiki#user-stories)_
 
 ## Test Report
+### Unit Tests
 We added unit tests to the complaint controller to make sure the investigator and administrator can set a disposition and discipline to the complaint, respectively. We also added tests to check both user types can add comments (or notes) to a complaint.
 
 The Unit Tests results can be found [here](https://raw.githubusercontent.com/alayor-westga/CS6290_PSPro/main/docs/testReports/i2/UnitTestReport.png).
 
+### E2E Tests
 A total of 7 new E2E test scenarios were included in this iteration. 
-We added a couple of scenarios to the "Add New Complaint" feature to make sure we can add complaints from citizens that are already registered on the system. And also, to make sure that any modification to the citizen info is reflected in the database. 
+We added a couple of scenarios to the "Add New Complaint" feature to make sure supervisors can add complaints from citizens that are already registered on the system. And also, to make sure that any modification to the citizen info is reflected in the database. 
 
 Another couple of test scenarios were added to make sure investigators and administrators can append notes to a complaint. Also, we make sure investigators can add a disposition to a complaint, and administrators can add a discipline.
 We added a scenario step that verifies a complaint can no longer be seen by an investigator when the administrator sets its discipline.
-Finally, we added a scenario that makes sure the complaint list is correctly filtered when selecting an officer from the officers list in the investigator and administrator dashboards.
+Finally, we added a scenario that makes sure the complaint list is correctly filtered when selecting an officer from the officer's UI combo box in the investigator and administrator dashboards.
 
 The E2E test results can be found [here](https://cs6290.s3.us-west-1.amazonaws.com/E2ETestsReportI2.html#/document/Standalone).
 
