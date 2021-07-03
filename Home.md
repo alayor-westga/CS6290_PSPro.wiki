@@ -80,10 +80,12 @@ After a case has been closed, an officer can view a list of all cases in which h
 4. Select and view the details of any complaint from the list. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2:-Deliverables))
 5. Add date-time stamped information to the complaint. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2:-Deliverables))
 6. Close the Complaint by Assigning a discipline and record it in the system (none, letter of reprimand, suspension, demotion, termination. ([Iteration 2](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-2:-Deliverables))
-7. Generate a report that provides an overview of all complaints and provides some useful aggregated data (TBD). https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-3
+7. Generate a report that provides complaint statistics aggregated by year in the past 5 years. https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-3
 8. (OUT OF SCOPE) View complaints of officers who have received more than three complaints within the past twelve months.
 9. (OUT OF SCOPE) Manage officers and supervisors in the system (Create, Update, Delete, List).
 10. View a list, and the details of any closed complaints. ([Iteration 3](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-3))
+11. (OUT OF SCOPE) Report that includes names of citizens who have complained more than once in the past year, and the number of complaints each of these citizens made
+12. (OUT OF SCOPE) Report that includes number of complaints investigated by each investigator, as a well as a breakdown by investigator of the dispositions they assigned during the past year
 
 ### As an Officer, I want to:
 1. (OUT OF SCOPE) View a list of <strong>closed</strong> complaints in which I am the accused officer.
