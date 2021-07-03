@@ -16,7 +16,7 @@ Finally, a new report will be included that will show complaint statistics aggre
 
 _[Issue #80](https://github.com/alayor-westga/CS6290_PSPro/issues/80)_, _[Issue #81](https://github.com/alayor-westga/CS6290_PSPro/issues/81)_
 
-* The Total number of complaints by year for the past 5 years.
+* Total number of complaints by year for the past 5 years.
 * Most common complaint made by year for the past 5 years.
 * Percentage of sustained complaints by year for the past 5 years.
 * Most frequently named officer in complaints by year for the past 5 years.
