@@ -72,6 +72,8 @@ After a case has been closed, an officer can view a list of all cases in which h
 8. (OUT OF SCOPE) Search for complaints by the complaining party.
 9. (OUT OF SCOPE) Create new complaints just like a supervisor.
 10. View a list, and the details of any closed complaints. ([Iteration 3](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-3))
+11. Sort the complaint list by date, officer, citizen, and allegation. ([Iteration 3](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-3))
+
 
 ### As an Administrator, I want to:
 1. Login into the System. ([Iteration 1](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-1:-Deliverables))
@@ -86,6 +88,7 @@ After a case has been closed, an officer can view a list of all cases in which h
 10. View a list, and the details of any closed complaints. ([Iteration 3](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-3))
 11. (OUT OF SCOPE) Report that includes names of citizens who have complained more than once in the past year, and the number of complaints each of these citizens made
 12. (OUT OF SCOPE) Report that includes number of complaints investigated by each investigator, as a well as a breakdown by investigator of the dispositions they assigned during the past year
+13. Sort the complaint list by date, officer, citizen, and allegation. ([Iteration 3](https://github.com/alayor-westga/CS6290_PSPro/wiki/Iteration-3))
 
 ### As an Officer, I want to:
 1. (OUT OF SCOPE) View a list of <strong>closed</strong> complaints in which I am the accused officer.
