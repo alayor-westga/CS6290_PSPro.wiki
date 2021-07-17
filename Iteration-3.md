@@ -6,6 +6,16 @@ as well as E2E test scenarios that will cover these features.
 
 Finally, a new report will be included that will show complaint statistics aggregated by year in the past 5 years.
 
+## Iteration Summary
+In this iteration we addressed the issues brought forward by Dr. Yoder in the feedback for Iteration #2. Namely, we provided an alert to the user when searching for a citizen does not yield results, and we implemented functionality in the ComplaintList View to order every column in ascending or descending order.
+
+We also added functionality to view closed complaints in the ComplaintList View, as well as the details of these complaints.  This can be accomplished while logged on as an administrator or an investigator.
+
+In addition, we added an option to the drop down list in the ComplaintList View to show only those complaints for officers having more than three complaints in the past year. This feature is helpful for an administrator who wants to obtain a quick snapshot of those officers who may need extra attention. This feature could be considered as an early warning system of sorts.
+
+And finally, we implemented a report (using the report function) to generate aggregated data for the past five years, as outlined below under user stories (Issue #81).  This report provides administrators with a snapshot of critical aggregated data elements.
+
+Regarding e2e tests, several were implemented to test the new functionality outlined above.
 
 ## User Stories To Be Covered
 ### As an investigator, I want to:
