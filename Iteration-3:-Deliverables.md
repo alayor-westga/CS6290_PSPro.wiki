@@ -45,6 +45,7 @@ The link to the unit tests can be found [here](https://github.com/alayor-westga/
 For this iteration, we added several more e2e tests.  Under 'Manage Complaint As Investigator', we added 'See closed complaint' and 'Complaints for officers having greater than three complaints in past year' to test the new functionality that we added. Under 'Manage Complaint As Administrator' we added 'See Active Complaints by officer' (which we forgot to add last iteration) and 'Complaints for officers having greater than three complaints in past year', which is new functionality.
 
 The link to the end-to-end test report can be found [here](https://cs6290.s3.us-west-1.amazonaws.com/E2ETestsReportI3.html).
+![Test Analytics Report Iteration 3](https://github.com/alayor-westga/CS6290_PSPro/blob/main/docs/testReports/i3/TestReportAnalytics.PNG?raw=true)
 
 ## Future Features (number indicates priority)
 # User Stories
