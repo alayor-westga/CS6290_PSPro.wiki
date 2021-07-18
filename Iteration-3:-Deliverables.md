@@ -6,6 +6,20 @@ as well as E2E test scenarios that will cover these features.
 
 Finally, a new report will be included that will show complaint statistics aggregated by year in the past 5 years.
 
+## App Download Links
+* [EXE File](https://github.com/alayor-westga/CS6290_PSPro/blob/main/installation/?/?) (v3)
+* [Installer](https://github.com/alayor-westga/CS6290_PSPro/blob/main/installation/?/?) (v3)
+
+_Note: In case the exe file doesn't work, please try with the installer._
+
+In addition, if you receive the error message in your web browser's download bar: 'PSPro.exe is not commonly downloaded and may be dangerous' or 'this file could harm your computer and was blocked', please click the option to 'see more' or 'keep' in your browser. Once the program launches, if Microsoft Defender prevents the app from running, click 'More info' and then select the option to 'Run Anyway.'
+
+## Credentials
+* Supervisor (username: **s-001**, password: **1234**)
+* Investigator (username: **i-001**, password: **1234**)
+* Administrator (username: **a-001**, password: **1234**)
+
+
 ## Iteration Summary
 In this iteration we addressed the issues brought forward by Dr. Yoder in the feedback for Iteration #2. Namely, we provided an alert to the user when searching for a citizen does not yield results, and we implemented functionality in the ComplaintList View to order every column in ascending or descending order.
 
