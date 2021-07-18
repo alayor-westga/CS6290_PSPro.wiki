@@ -49,7 +49,7 @@ The link to the end-to-end test report can be found [here](https://cs6290.s3.us-
 ## Future Features (number indicates priority)
 # User Stories
 ### As an Officer, I want to:
-1. View a list of <strong>closed</strong> complaints in which I am the accused officer.
+1. View a list of <strong>closed</strong> complaints in which I am the accused officer, and the details of those complaints.
 ### As an Administrator, I want to:
 2. Manage officers and supervisors in the system (Create, Update, Delete, List).
 ### As an Investigator, I want to:
