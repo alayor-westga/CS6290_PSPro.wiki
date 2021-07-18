@@ -45,3 +45,15 @@ The link to the unit tests can be found [here](https://github.com/alayor-westga/
 For this iteration, we added several more e2e tests.  Under 'Manage Complaint As Investigator', we added 'See closed complaint' and 'Complaints for officers having greater than three complaints in past year' to test the new functionality that we added. Under 'Manage Complaint As Administrator' we added 'See Active Complaints by officer' (which we forgot to add last iteration) and 'Complaints for officers having greater than three complaints in past year', which is new functionality.
 
 The link to the end-to-end test report can be found [here](https://cs6290.s3.us-west-1.amazonaws.com/E2ETestsReportI3.html).
+
+## Future Features (number indicates priority)
+# User Stories
+### As an Officer, I want to:
+1. View a list of <strong>closed</strong> complaints in which I am the accused officer.
+### As an Administrator, I want to:
+2. Manage officers and supervisors in the system (Create, Update, Delete, List).
+### As an Investigator, I want to:
+3. Create new complaints just like a supervisor.
+4. Search for complaints by the complaining party.
+### As the System Administrator, I want to:
+5. Manage authorization tokens for the DB user when executing Stored Procedures.
