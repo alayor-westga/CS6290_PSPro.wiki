@@ -39,7 +39,9 @@ _[Issue #80](https://github.com/alayor-westga/CS6290_PSPro/issues/80)_, _[Issue 
 14. View complaints of officers who have received more than three complaints within the past twelve months _[Issue #88](https://github.com/alayor-westga/CS6290_PSPro/issues/88)_
 
 ## Test Report
+### Unit Tests
+The link to the unit tests can be found here.
 ### e2e Tests
-For this iteration, we added several more e2e tests.  
+For this iteration, we added several more e2e tests.  Under 'Manage Complaint As Investigator' and 'Manage Complaint As Administrator', we added 'See closed complaint' and 'Complaints for officers having greater than three complaints in past year' to test the new functionality that we added.
 
 The link to the end-to-end test report can be found [here](https://cs6290.s3.us-west-1.amazonaws.com/E2ETestsReportI3.html).
