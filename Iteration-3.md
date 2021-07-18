@@ -17,7 +17,7 @@ And finally, we implemented a report (using the report function) to generate agg
 
 Regarding e2e tests, several were implemented to test the new functionality outlined above.
 
-## User Stories To Be Covered
+## Completed User Stories
 ### As an investigator, I want to:
 10. View a list and the details of any closed complaints. _[Issue #76](https://github.com/alayor-westga/CS6290_PSPro/issues/76)_ , _[Issue #78](https://github.com/alayor-westga/CS6290_PSPro/issues/78)_
 11. Sort the complaint list by date, officer, citizen, and allegation. _[Issue #87](https://github.com/alayor-westga/CS6290_PSPro/issues/87)_
@@ -37,3 +37,9 @@ _[Issue #80](https://github.com/alayor-westga/CS6290_PSPro/issues/80)_, _[Issue 
 10. View a list and the details of any closed complaints. _[Issue #77](https://github.com/alayor-westga/CS6290_PSPro/issues/77)_ , _[Issue #79](https://github.com/alayor-westga/CS6290_PSPro/issues/79)_
 13. Sort the complaint list by date, officer, citizen, and allegation. _[Issue #87](https://github.com/alayor-westga/CS6290_PSPro/issues/87)_
 14. View complaints of officers who have received more than three complaints within the past twelve months _[Issue #88](https://github.com/alayor-westga/CS6290_PSPro/issues/88)_
+
+## Test Report
+### e2e Tests
+For this iteration, we added several more e2e tests.  
+
+The link to the end-to-end test report can be found [here](https://cs6290.s3.us-west-1.amazonaws.com/E2ETestsReportI3.html).
