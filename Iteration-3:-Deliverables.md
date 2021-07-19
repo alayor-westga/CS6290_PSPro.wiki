@@ -7,8 +7,8 @@ as well as E2E test scenarios that will cover these features.
 Finally, a new report will be included that will show complaint statistics aggregated by year in the past 5 years.
 
 ## App Download Links
-* [EXE File](https://github.com/alayor-westga/CS6290_PSPro/blob/main/installation/i3/Setup.exe) (v3)
-* [Installer](https://github.com/alayor-westga/CS6290_PSPro/blob/main/installation/i3/Setup.zip) (v3)
+* [EXE File](https://github.com/alayor-westga/CS6290_PSPro/blob/main/installation/i3/PSPro.exe?raw=true) (v3)
+* [Installer](https://github.com/alayor-westga/CS6290_PSPro/blob/main/installation/i3/Setup.zip?raw=true) (v3)
 
 _Note: In case the exe file doesn't work, please try with the installer._
 
